@@ -6,11 +6,12 @@ import sys
 # Line 3: avg earned per comp, 1 - 20,000
 # SOLUTION: line 1 x line 3 lol
 
-def main() -> int:
-    n = input()
-    c = input()
-    p = input()
-    return int(n * p)
+def main():
+    n = int(input("1: "))
+    c = int(input("2: "))
+    p = int(input("3: "))
+    print(n * p)
+    # return int(n * p)
 
 
 # Singleton pattern lol
