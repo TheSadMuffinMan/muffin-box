@@ -7,9 +7,9 @@ import sys
 # SOLUTION: line 1 x line 3 lol
 
 def main():
-    n = int(input("1: "))
-    c = int(input("2: "))
-    p = int(input("3: "))
+    n = int(input())
+    c = int(input())
+    p = int(input())
     print(n * p)
     # return int(n * p)
 
@@ -17,3 +17,5 @@ def main():
 # Singleton pattern lol
 if __name__ == "__main__":
     main()
+
+# Accepted 18 December 2026 les goo
