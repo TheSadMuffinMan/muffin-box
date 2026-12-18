@@ -1,5 +1,7 @@
 import sys
 
+# https://open.kattis.com/problems/hackaholics
+
 # Input:
 # Line 1: number of competitions, 1 - 100
 # Line 2: money going to be spent on comps, 1 - 100,000
